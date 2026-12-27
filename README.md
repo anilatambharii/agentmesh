@@ -25,10 +25,10 @@
 |---|---|
 | **Platform / AI Infra team** (Google, Meta, NVIDIA, Anthropic) | A drop-in governance sidecar for your internal LLM gateway |
 | **Enterprise CTO / VP Eng** | One policy file that enforces cost caps, compliance, and security across every AI tool your engineers use |
-| **Healthcare / Legal / Finance team** | HIPAA PHI masking + EU AI Act compliance reports out of the box |
+| **Healthcare / Legal / Finance team** | PHI masking + report templates that map controls to EU AI Act and HIPAA |
 | **FinOps / Finance** | Per-team chargeback reports — know exactly which team spent what on AI |
 | **Security team** | Prompt injection detection + PII scanning + output toxicity filter on every request |
-| **Solo engineer / startup** | 75% cost reduction on day one, zero code changes to your agents |
+| **Solo engineer / startup** | Shared cache and budgets with zero code changes to your agents. The demo shows 75% lower cost on 20 repeat-heavy requests; your savings depend on how often your requests repeat |
 
 ---
 
@@ -46,7 +46,7 @@ AgentMesh ships a complete enterprise security and compliance stack — no third
 | **Redis distributed cache** | `agentmesh/cache/redis_backend.py` | Shared semantic cache across multiple proxy instances — falls back to in-memory if Redis is unavailable |
 | **SAML / SSO identity** | `agentmesh/integrations/saml_handler.py` | Extracts team/user identity from SAML assertions, OIDC JWTs, or pre-verified proxy headers |
 | **Vendor health monitor** | `agentmesh/optimizer/health_monitor.py` | Per-vendor circuit breaker — automatically routes around degraded APIs |
-| **EU AI Act / HIPAA reports** | `agentmesh/compliance/pdf_report.py` | One-click compliance reports for EU AI Act, HIPAA, SOC2, NIST AI RMF — Markdown and PDF |
+| **EU AI Act / HIPAA reports** | `agentmesh/compliance/pdf_report.py` | Report templates that map AgentMesh controls to EU AI Act, HIPAA, SOC 2 and NIST AI RMF, in Markdown and PDF. A starting point for your auditors, not a certification |
 | **Chargeback export** | `agentmesh/attribution/chargebacks.py` | Per-team, per-month, per-model cost attribution — CSV and JSON for internal billing |
 
 ### Quick config
